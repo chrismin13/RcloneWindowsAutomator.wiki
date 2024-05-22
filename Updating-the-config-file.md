@@ -8,7 +8,7 @@ Add:
 ```python
 NETWORK_SHARE = {
     ...
-    username = "your_smb_username",
-    password = "your_smb_password",
+    "username" = "your_smb_username",
+    "password" = "your_smb_password",
 }
 ```
